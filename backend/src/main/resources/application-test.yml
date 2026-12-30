@@ -6,6 +6,11 @@ spring:
     password:
   jpa:
     hibernate:
-      ddl-auto: validate
+      ddl-auto: create-drop
   flyway:
     enabled: false
+
+app:
+  jwt:
+    secret: chave-teste-isolada-lie-lar-catalogo-minimo-32-bytes
+    expiration-minutes: 60

@@ -3,6 +3,7 @@
 .env.*
 !.env.example
 .docs
+.agents
 
 # Backend
 backend/target/
