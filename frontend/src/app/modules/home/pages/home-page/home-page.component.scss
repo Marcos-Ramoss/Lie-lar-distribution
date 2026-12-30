@@ -1,0 +1,48 @@
+.hero {
+  padding-block: 32px;
+
+  @media (min-width: 768px) {
+    padding-block: 48px;
+  }
+
+  &__caixa {
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @media (min-width: 768px) {
+      padding: 40px;
+    }
+  }
+
+  &__eyebrow {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+  }
+
+  &__titulo {
+    font-size: 1.75rem;
+    line-height: 1.2;
+    color: var(--brand-primary);
+
+    @media (min-width: 768px) {
+      font-size: 2.25rem;
+    }
+  }
+
+  &__descricao {
+    max-width: 640px;
+    color: var(--brand-secondary);
+  }
+
+  &__acoes {
+    padding-top: 8px;
+  }
+}
